@@ -1,0 +1,2 @@
+export function validateInvoice({subtotal,tax,total,gstin}){const errors=[];if(Math.abs(Number(subtotal)+Number(tax)-Number(total))>1)errors.push('Total mismatch');if(!/^[0-9]{2}[A-Z]{5}[0-9]{4}[A-Z][0-9A-Z]Z[0-9A-Z]$/.test(String(gstin||'').trim().toUpperCase()))errors.push('GSTIN format');return{ok:!errors.length,errors,next:!errors.length?'Ready for Tally-ready CSV':'Exception queue for human review'}}
+export function enquiryCheck(e){return Boolean(e&&e.name&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e.email||'')&&e.message)}

@@ -1,0 +1,8 @@
+{
+  "app": "gstinvoice-agent",
+  "status": "ok",
+  "version": "1.0.0",
+  "mode": "simulated-demo-enquiry-only",
+  "agent": "GST Invoice Desk Agent",
+  "proposedUrl": "https://gstinvoice.productbyronee.me"
+}

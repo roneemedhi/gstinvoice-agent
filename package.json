@@ -1,0 +1,12 @@
+{
+  "name": "gstinvoice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Extracts GST invoices, validates totals and GSTIN, queues exceptions, and exports Tally-ready CSV.",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "build": "node -e \"console.log('static app, no build step, publish folder as-is')\"",
+    "serve": "python3 -m http.server 8805"
+  }
+}
