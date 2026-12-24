@@ -2,7 +2,9 @@
 
 Extracts GST invoices, validates totals and GSTIN, queues exceptions, and exports Tally-ready CSV.
 
-- Proposed live URL (not published yet): https://gstinvoice.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://gstinvoice.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/gstinvoice-agent` (not created yet)
 - Buyer: CA firms and SMB finance teams
 - Pricing: ₹14,999 setup + ₹5,999/mo up to 500 docs
