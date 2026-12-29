@@ -9,6 +9,8 @@ A simulated demo for checking GST invoices before they are posted. Enter the sub
 
 ![GST Invoice Desk Agent home screen, labelled simulated demo and enquiry only, with the pilot offer below the hero](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Who it is for
 
 CA firms and SMB finance teams in India who receive invoices in volume and want the obvious errors separated from the clean documents before a person reviews them.
