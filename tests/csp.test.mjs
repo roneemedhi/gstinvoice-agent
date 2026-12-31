@@ -1,0 +1,15 @@
+import assert from "node:assert";
+import { readFileSync, existsSync } from "node:fs";
+const html = readFileSync("index.html", "utf8");
+assert.ok(html.includes('<script src="theme.js"></script>'), "external pre-paint theme script");
+assert.ok(html.indexOf("theme.js") < html.indexOf("src/styles.css"), "theme before paint");
+assert.ok(!/<script(?![^>]*\bsrc=)[^>]*>/.test(html), "no inline script");
+assert.ok(!/\son\w+=/.test(html), "no inline handlers");
+assert.ok(!/<style[\s>]/.test(html), "no inline style block");
+assert.ok(!/https:\/\/(fonts\.|images\.)/.test(html), "no external font or image host");
+assert.ok(existsSync("theme.js"), "theme.js exists");
+const css = readFileSync("src/styles.css", "utf8");
+assert.ok(!/@import\s+url\(\s*['"]?https:/.test(css), "no external CSS import");
+assert.ok(css.includes('[data-theme="dark"]'), "dark theme styled");
+assert.ok(css.includes("min-height:48px"), "48px targets");
+console.log("gstinvoice-agent csp tests passed");
