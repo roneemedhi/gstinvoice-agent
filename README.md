@@ -33,6 +33,8 @@ CA firms and SMB finance teams in India who receive invoices in volume and want 
 
 Simulated demo, enquiry only. No payments, no uploads, no document extraction and no Tally export in this demo, and nothing you type leaves your browser. The GSTIN check is a format check only, it does not verify that a registration is active or correct. This is a workflow demo, not tax advice, confirm treatment with your CA.
 
+Amounts in the demo are checked between 0 and 10,00,000. Empty, negative, over-limit, all-zero and tax-over-subtotal entries are limited or sent to the exception queue with a plain explanation, and GSTIN problems (length, spaces, format, state code) are named. Light and dark themes both meet WCAG AA, the choice is saved, and the page works from 320px to 2560px with no overlap.
+
 ## Run locally
 
 ```bash
